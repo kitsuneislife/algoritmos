@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+// Calcula ferraduras necessárias para cavalos
 int main() {
     int cavalos;
     

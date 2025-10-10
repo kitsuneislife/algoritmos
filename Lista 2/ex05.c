@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+// Calcula quantos litros de gasolina pode comprar
 int main() {
     float preco_litro, valor_pagamento;
     

@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+// Calcula média ponderada de três notas
 int main() {
     float nota1, nota2, nota3;
     

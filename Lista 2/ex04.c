@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+// Calcula dias vividos a partir da idade
 int main() {
     char nome[50];
     int idade;

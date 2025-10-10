@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+// Calcula dias passados desde o início do ano
 int main() {
     int dia, mes;
     

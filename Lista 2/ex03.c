@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+// Calcula total arrecadado e valor para poupança
 int main() {
     int paes, broas;
     

@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+// Calcula a área de um terreno
 int main() {
     float largura, comprimento;
     

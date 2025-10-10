@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+// Calcula valor total arrecadado com camisetas
 int main() {
     int pequenas, medias, grandes;
     
